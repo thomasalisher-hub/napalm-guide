@@ -6,3 +6,8 @@
 @media(prefers-reduced-motion:reduce){.guide *{animation:none!important;transition:none!important;scroll-behavior:auto!important}.guide-route a:hover{transform:none}}
 .guide-subtitle{margin:28px 0 10px;font-size:clamp(1.09rem,2.4vw,1.3rem);letter-spacing:-.02em;color:var(--text)}.illustrated-steps{display:grid;gap:14px;margin:17px 0 26px}.illustrated-steps figure{margin:0}.illustrated-steps figcaption strong{color:var(--sage);font-size:12px}.illustrated-steps figcaption{font-size:13px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+
+/* Reading position: stable hit area, subtle matte tint and a slim accent. */
+.guide-nav nav a[aria-current="location"]{background:#b8caa714;color:var(--sage);box-shadow:inset 2px 0 0 #b8caa77a}
+.guide-nav nav a[aria-current="location"] span{color:var(--sage)}
+.guide-nav nav a[aria-current="location"]:hover{background:#b8caa71c}
